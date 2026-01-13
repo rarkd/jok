@@ -1,0 +1,152 @@
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Button Styles */
+.btn-primary {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300;
+}
+
+.btn-secondary {
+    @apply bg-gray-200 text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-300 transition duration-300;
+}
+
+.btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition duration-300;
+}
+
+.btn-success {
+    @apply bg-green-600 text-white px-4 py-2 rounded-lg hover:bg-green-700 transition duration-300;
+}
+
+/* Card Styles */
+.card {
+    @apply bg-white rounded-xl shadow overflow-hidden;
+}
+
+.card-header {
+    @apply px-6 py-4 border-b border-gray-200;
+}
+
+.card-body {
+    @apply p-6;
+}
+
+/* Form Styles */
+.form-input {
+    @apply w-full px-3 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500;
+}
+
+.form-label {
+    @apply block text-gray-700 font-medium mb-2;
+}
+
+/* Status Badges */
+.badge-pending {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-yellow-100 text-yellow-800;
+}
+
+.badge-progress {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-blue-100 text-blue-800;
+}
+
+.badge-completed {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800;
+}
+
+.badge-used {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-green-100 text-green-800;
+}
+
+.badge-active {
+    @apply px-2 inline-flex text-xs leading-5 font-semibold rounded-full bg-yellow-100 text-yellow-800;
+}
+
+/* Alert Styles */
+.alert-success {
+    @apply bg-green-50 text-green-700 p-4 rounded-lg mb-6;
+}
+
+.alert-error {
+    @apply bg-red-50 text-red-700 p-4 rounded-lg mb-6;
+}
+
+.alert-info {
+    @apply bg-blue-50 text-blue-700 p-4 rounded-lg mb-6;
+}
+
+/* Table Styles */
+.table-container {
+    @apply overflow-x-auto;
+}
+
+.table {
+    @apply min-w-full divide-y divide-gray-200;
+}
+
+.table-head {
+    @apply bg-gray-50;
+}
+
+.table-header {
+    @apply px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider;
+}
+
+.table-row {
+    @apply bg-white divide-y divide-gray-200;
+}
+
+.table-cell {
+    @apply px-6 py-4 whitespace-nowrap;
+}
+
+/* Modal Styles */
+.modal {
+    @apply hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center p-4 z-50;
+}
+
+.modal-content {
+    @apply bg-white rounded-xl shadow-lg w-full max-w-md;
+}
+
+.modal-header {
+    @apply px-6 py-4 border-b border-gray-200;
+}
+
+.modal-body {
+    @apply p-6;
+}
+
+.modal-footer {
+    @apply flex justify-end space-x-3;
+}
+
+/* Responsive Utilities */
+@media (max-width: 768px) {
+    .responsive-table {
+        @apply block overflow-x-auto;
+    }
+    
+    .responsive-table thead {
+        @apply block;
+    }
+    
+    .responsive-table tbody {
+        @apply block;
+    }
+    
+    .responsive-table tr {
+        @apply block mb-4;
+    }
+    
+    .responsive-table td {
+        @apply block px-6 py-2;
+    }
+    
+    .responsive-table td:before {
+        content: attr(data-label) ": ";
+        font-weight: bold;
+        display: inline-block;
+        width: 120px;
+    }
+}
